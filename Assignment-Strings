@@ -1,0 +1,92 @@
+
+# --Check if a string is a palindrome.
+
+import re
+def palindromeStr(a1):
+  p= r'[^a-zA-Z0-9]'
+  a = re.sub(p,'',a1).upper()
+  e= len(a)-1
+  cnt = round(len(a)/2) 
+
+  for i in range(cnt):
+    if a[i] == a[e]:
+      e -=1
+    else:  
+      return False
+  return True
+
+a = "A man, a plan, a canal: Panama,"
+if (palindromeStr(a)):
+  print(f"{a} >> is Palindrome")
+else:
+  print(f"{a} >> is NOT Palindrome")  
+
+
+
+# -- Check if two strings are anagrams.
+
+def AnagramsStr(a,b):
+  a1 = "".join(sorted(a))
+  b1 = "".join(sorted(b))
+
+  # a1 = list(a)
+  # a1.sort()
+  # a1 = "".join(a1)
+  # b1 = list(b)
+  # b1.sort()
+  # b1 = "".join(b1)
+  # print(a1, b1)
+
+  if a1 == b1:
+    print(f"{a} and {b} are Anagrams")
+  else:
+      print(f"{a} and {b} are NOT Anagrams")
+
+a = "Acinema"
+b = "icemanA"
+AnagramsStr(a,b)
+
+
+# --Count the frequency of characters in a string.
+
+
+def freqChars(a):
+  fc = {}
+  for i , v in enumerate(a):
+    print(i , v) 
+    if v in fc:
+      fc[v] += 1
+    else:
+      fc[v] = 1  
+  return fc
+
+a = "this is Python"
+print(freqChars(a))
+
+
+
+
+# --Reverse the words in a sentence.
+
+a = "this is reverse string"
+# -- Split to create list
+b = a.split()
+print(b)
+# -- reverse list 
+d = b[::-1]
+print(d)
+# -- Turn list to Sentence
+e = " ".join(d)
+print(e)
+
+
+# --Remove duplicate characters from a string while preserving order.
+
+a ="this is string"
+b= ""
+for i in (a):
+  if i not in b:
+    b +=i
+print(b)
+
+
