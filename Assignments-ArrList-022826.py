@@ -1,3 +1,4 @@
+
 # -- Rotate a list to the right by k positions.
 # a1 = [1,2,3,4,5]
 # a = enumerate(a1)
@@ -13,6 +14,7 @@
 #   k+=1
 
 # print(b)
+
 
 
 # Find common elements between two lists.
@@ -84,10 +86,10 @@
 #     print("list is NOT strictly increasing")
         
 # --Find the largest and smallest elements in a list.
-# -- sol -1 
+-- sol -1 
 a = [11,22,33,44,1,545,132,45,6456,657,123]
 print("max - ", max(a), "min - ", min(a))
-# --SOl - 2
+--SOl - 2
 mx = a[0]
 mn = a[0]
 for i in range(1,len(a)):
@@ -98,3 +100,7 @@ for i in range(1,len(a)):
     else:
         None    
 print("max - ", mx, "min - ", mn)
+            
+          
+    
+    
